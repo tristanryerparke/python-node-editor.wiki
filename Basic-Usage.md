@@ -1,8 +1,8 @@
 Let's say your python project is too flexible/modular to keep re-writing a frontend for it. Or maybe you don't want to keep looking at code while you're running some python functions you wrote while tweaking the inputs.
 
-To make functions usable on the frontend, all you have to do is fully type them.
+To make functions usable on the frontend, all you have to do is fully type annotate them.
 
-Here's a sample function in `test_file.py` that gives you the value of a percent of a given number.
+Here's a sample typed function in `test_file.py` that gives you the value of a percent of a given number.
 ```python
 def percentage(x: float, percentage: int) -> float:
     return x * (percentage / 100)
