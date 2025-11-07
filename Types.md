@@ -14,6 +14,6 @@ def add_point2d_pydantic(a: Point2D, b: Point2D) -> Point2D:
     return Point2D(x=a.x + b.x, y=a.y + b.y)
 ```
 
-When you run 
+Then, run `uv run main.py folder_with_files/file_with_funcs.py`, run the frontend and navigate to the types
 
 
