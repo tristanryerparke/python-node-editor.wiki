@@ -2,18 +2,18 @@ Let's say your python project is too flexible/modular to keep re-writing a front
 
 To make functions usable on the frontend, all you have to do is fully type annotate them.
 
-Here's a sample typed function in `test_file.py` that gives you the value of a percent of a given number.
+Here's a sample typed function in [basic_percentage.py](https://github.com/tristanryerparke/python-node-editor/blob/main/examples/basic_percentage.py) that gives you the value of a percent of a given number.
 ```python
 def percentage(x: float, percentage: int) -> float:
     return x * (percentage / 100)
 ```
 
-Now, if you run `uv run main.py test_file.py`, you'll notice the following output:
+Now, if you run `uv run main.py examples/basic_percentage.py`, you'll notice the following output:
 ```
-INFO:     Started server process [62524]
+INFO:     Started server process [37465]
 INFO:     Waiting for application startup.
-Analyzing folder_with_files/test_file.py:
-Found 4 functions and 2 types
+Analyzing examples/basic_percentage.py:
+Found 1 functions and 2 types
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
 ```
@@ -21,9 +21,16 @@ INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
 Then, in a separate terminal run `bun run dev` and navigate to the frontend's url.
 Drag the "Percentage" node onto the canvas and you should see the following:
 
-<img alt="Screenshot 2025-11-06 at 13 29 05" src="https://github.com/user-attachments/assets/e75bb390-7050-4707-8f15-6f6c2b19540b" />
-
+<img alt="Screenshot 2025-11-10 at 12 29 09" src="https://github.com/user-attachments/assets/a9028fa3-b9e0-43dc-b652-fbfbacefa65c" />
 
 Type in `50` in the "x" field and `25` in the "percentage" field, press the execute button and you should see a result of `12.5`.
 
-This means the backend just ran your python program using the arguments you set via the graphical interface, and displayed the result.
+This means the backend just ran your python program using the arguments you set via the graphical interface, and displayed the result:
+
+<img alt="Screenshot 2025-11-10 at 12 29 48" src="https://github.com/user-attachments/assets/a0a10275-3aa7-485c-bea6-2541a06a7516" />
+
+Now, drag a second percentage node to the canvas and attach the output from the first node into the `x` input field on the new node.
+Configure the percentage field as `50%` and run the code. You should get this result:
+<img alt="Screenshot 2025-11-10 at 12 37 32" src="https://github.com/user-attachments/assets/457c7b08-987b-4c6a-900f-e073dfa5a350" />
+
+Based on the connection (or edge) that you made, the backend piped the output of the first node into the input of the second node, ran both, and posted the results back to the frontend.
