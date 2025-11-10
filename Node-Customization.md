@@ -21,4 +21,7 @@ from app.display import add_node_options
 def calculate_rectangle_area(width: float, height: float) -> float:
     return width * height
 ```
+<img alt="Screenshot 2025-11-10 at 15 02 40" src="https://github.com/user-attachments/assets/e9e34d43-e1e2-44e5-9a27-f479795a4468" />
+
+
 
