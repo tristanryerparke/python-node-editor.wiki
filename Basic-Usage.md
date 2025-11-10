@@ -2,7 +2,7 @@ Let's say your python project is too flexible/modular to keep re-writing a front
 
 To make functions usable on the frontend, all you have to do is fully type annotate them.
 
-Here's a sample typed function in [basic_percentage.py](https://github.com/tristanryerparke/python-node-editor/blob/main/examples/basic_percentage.py) that gives you the value of a percent of a given number.
+Here's a sample typed function in [basic_percentage.py](https://github.com/tristanryerparke/python-node-editor/blob/main/examples/basic_percentage.py) that calculates a percentage of the given number `x`.
 ```python
 def percentage(x: float, percentage: int) -> float:
     return x * (percentage / 100)
