@@ -45,7 +45,7 @@ def integer_division_multiple_outputs(
 
 The `MultipleOutputs` class derives from the pydantic `BaseModel` class and acts a flag to the backend code analysis software to tell it to look for your multiple outputs class and display them. On the frontend, this function will be displayed like this:
 <div align="center">
-  <img alt="Screenshot 2025-11-10 at 15 20 08" src="https://github.com/user-attachments/assets/a9e6d239-261f-4d96-a42d-a496da165793" />
+  <img height="100" alt="Screenshot 2025-11-10 at 15 20 08" src="https://github.com/user-attachments/assets/a9e6d239-261f-4d96-a42d-a496da165793" />
 </div>
 
 
