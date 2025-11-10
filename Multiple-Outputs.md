@@ -1,4 +1,3 @@
-### Multiple Outputs
 Python functions can't really have multiple outputs, you can return a tuple and unpack it, but that tuple is still a single return value.
 In node-based editors, you might want a node to have more than one output. PNE provides an easy way to do this, with type annotations as well. For this example please inspect [examples/basic_multiple_outputs.py](https://github.com/tristanryerparke/python-node-editor/blob/main/examples/basic_multiple_outputs.py) and run `uv run main.py examples/basic_multiple_outputs.py`.
 
