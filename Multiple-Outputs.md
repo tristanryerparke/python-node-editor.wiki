@@ -16,7 +16,7 @@ def integer_division_multiple_outputs(
     return IntegerDivisionOutputs(quotient=quotient, remainder=remainder)
 ```
 
-The `MultipleOutputs` class derives from the pydantic `BaseModel` class and acts a flag to the backend code analysis software to tell it to look for your multiple outputs class and display them. You can name the class anything you like, as long as it subclasses `MultipleOutputs`. On the frontend, this function will be displayed like this:
+The `MultipleOutputs` class derives from the pydantic `BaseModel` class and acts a flag for the backend analysis software to find your multiple output class and display the outputs correctly . You can name the class anything you like, as long as it subclasses `MultipleOutputs`. On the frontend, this function will be displayed like this:
 <div align="center">
   <img height="300" alt="Screenshot 2025-11-10 at 15 20 08" src="https://github.com/user-attachments/assets/a9e6d239-261f-4d96-a42d-a496da165793" />
 </div>
