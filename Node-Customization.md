@@ -3,6 +3,9 @@ This app is meant to make it easy for you to execute your python code visually, 
 
 Examples for node customization are in this file: [examples/basic_custominfo.py](https://github.com/tristanryerparke/python-node-editor/blob/main/examples/basic_custominfo.py) and can be run with `uv run main.py examples/basic_custominfo.py`
 
+### Docstrings
+Docstring analysis is built into PNE by default, when you add a docstring on your function, it appears when you mouse over the function's node in the node picker.
+
 ### Node Name
 In python function names are restricted to a naming convention, and we might want a prettier name to display on the frontend. To add a custom name you can use the `add_node_options` decorator:
 
@@ -21,7 +24,8 @@ from app.display import add_node_options
 def calculate_rectangle_area(width: float, height: float) -> float:
     return width * height
 ```
-<img alt="Screenshot 2025-11-10 at 15 02 40" src="https://github.com/user-attachments/assets/e9e34d43-e1e2-44e5-9a27-f479795a4468" />
+<img alt="Screenshot 2025-11-10 at 15 27 03" src="https://github.com/user-attachments/assets/506cc3c9-7d69-4e26-9470-30d2b9da154f" />
+
 
 
 ### Multiple Outputs
