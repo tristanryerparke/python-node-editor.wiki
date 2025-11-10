@@ -48,4 +48,4 @@ The `MultipleOutputs` class derives from the pydantic `BaseModel` class and acts
   <img height="300" alt="Screenshot 2025-11-10 at 15 20 08" src="https://github.com/user-attachments/assets/a9e6d239-261f-4d96-a42d-a496da165793" />
 </div>
 
-
+These outputs work identically in the frontend to normal outputs, and can be chained to the inputs of other nodes.
