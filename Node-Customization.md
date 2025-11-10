@@ -1,5 +1,5 @@
 ### Intro
-This app is meant to make it easy for you to execute your python code visually, without you having to write the code in a special way (other than type annotating it). Hover there may be some times when you want to improve the experience on the frontend, or add functionalities that are too complex for the frontend to automatically analyze. PNE as a python library add some useful ways to augment your python code for use in the frontend.
+This app is meant to make it easy for you to execute your python code visually, without you having to write the code in a special way (other than type annotating it). However there may be times when you want to improve the experience on the frontend, or add functionalities that are too complex for the frontend to automatically analyze. PNE as a python library add some useful ways to augment your python code for use in the frontend.
 
 Examples for node customization are in this file: [examples/basic_custominfo.py](https://github.com/tristanryerparke/python-node-editor/blob/main/examples/basic_custominfo.py) and can be run with `uv run main.py examples/basic_custominfo.py`
 
