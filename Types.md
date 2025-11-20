@@ -1,5 +1,5 @@
 #### Intro to types within the app
-PNE detects the all the input and output types specified on the functions it analyzes for use in the frontend. However without writing your own TS components, frontend only has support for input/output display of certain types (for instance: a number input). You can add your own types in several different ways as shown on this page.
+PNE detects the all the input and output types specified on the functions it analyzes for use in the frontend. However without writing your own TS components, the frontend only has support for input/output display of certain types (for instance: a number input). You can add your own types in several different ways as shown on this page.
 
 #### Builtin Types
 Right now PNE is mostly only capable of doing stuff with `int`,`float`,`str` and unions of those types. However please see how you can create aliases and user models below.
