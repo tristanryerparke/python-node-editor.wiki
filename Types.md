@@ -1,7 +1,7 @@
 #### Intro to types within the app
 The frontend only has support for population or display of certain types (for instance: a number input). However you can add your own types in several different ways: 
 
-### Builtin Types
+#### Builtin Types
 Right now PNE is mostly only capable of doing stuff with `int`,`float`,`str` and unions of those types. However please see how you can create aliases and user models below.
 
 
