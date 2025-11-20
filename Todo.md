@@ -4,3 +4,5 @@
 - [x] Fully implement a dynamic number of inputs - for list creation and 
       - [x] Ensure edges perform correctly when dynamic inputs are added, deleted.
 
+- [ ] Image datatype and large object caching
+- [ ] Inspector / json editor
